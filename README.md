@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # pk-front-vue3
 
 This template should help get you started developing with Vue 3 in Vite.
@@ -66,3 +67,6 @@ npm run test:e2e
 ```sh
 npm run lint
 ```
+=======
+# vue-project
+>>>>>>> 2ae0acb348607621edddf885a27c156eaca9f056
